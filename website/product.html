@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Product Details | AURELIA NOIR</title>
+    <style>
+        @keyframes fade-in-up { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-up { animation: fade-in-up 0.8s ease-out forwards; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-[#667eea] to-[#764ba2] min-h-screen">
+
+    <header class="bg-white/95 shadow-lg p-6 flex justify-between items-center sticky top-0 z-50">
+        <a href="index.html" class="text-2xl font-bold text-[#764ba2]">✨ AURELIA NOIR</a>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-12">
+        <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12 flex flex-col md:flex-row gap-12 items-center animate-up">
+            <div class="w-full md:w-1/2 h-96 bg-gradient-to-br from-[#f5af19] to-[#f12711] rounded-2xl flex items-center justify-center text-white text-9xl">👗</div>
+            <div class="w-full md:w-1/2">
+                <p class="text-[#667eea] font-bold uppercase tracking-widest text-sm mb-2">Dresses</p>
+                <h1 class="text-5xl font-bold mb-4">Summer Floral Dress</h1>
+                <p class="text-3xl font-bold text-[#764ba2] mb-6">$59.99</p>
+                <p class="text-gray-600 mb-8 leading-relaxed text-lg">Premium floral print essential for your summer wardrobe. Lightweight, breathable, and designed for elegance.</p>
+                
+                <button onclick="addToCart()" class="w-full bg-gradient-to-r from-[#667eea] to-[#764ba2] text-white py-4 rounded-full font-bold text-lg hover:scale-105 transition duration-300 shadow-lg">Add to Cart</button>
+                <p id="message" class="mt-4 text-center text-green-600 font-bold opacity-0 transition-opacity duration-500">Added to AURELIA NOIR Cart!</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function addToCart() {
+            const msg = document.getElementById('message');
+            msg.classList.remove('opacity-0');
+            setTimeout(() => msg.classList.add('opacity-0'), 2000);
+        }
+    </script>
+<script src="js/app.js"></script>
+</body>
+</html>

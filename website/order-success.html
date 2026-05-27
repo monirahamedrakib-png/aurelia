@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed | AURELIA NOIR</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="bg-obsidian text-pearl h-screen flex items-center justify-center">
+
+    <div class="max-w-xl w-full text-center px-6">
+        <div id="check-container" class="w-24 h-24 bg-gold rounded-full mx-auto mb-12 flex items-center justify-center scale-0">
+            <i data-lucide="check" class="w-12 h-12 text-white"></i>
+        </div>
+        
+        <h1 class="text-4xl md:text-6xl font-serif mb-6 opacity-0 reveal">Order Confirmed</h1>
+        <p class="text-gray-400 text-lg mb-12 opacity-0 reveal">Your selection is being prepared with the utmost care. A confirmation email has been sent to your inbox.</p>
+        
+        <div class="border-t border-gold/10 pt-12 opacity-0 reveal">
+            <p class="text-xs uppercase tracking-[0.3em] text-gold font-bold mb-8">Next Steps</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+                <div>
+                    <h3 class="text-sm font-bold mb-2 uppercase tracking-widest">Handcrafting</h3>
+                    <p class="text-xs text-gray-500 leading-relaxed">Our artisans will now begin the final inspection of your items.</p>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold mb-2 uppercase tracking-widest">Global Express</h3>
+                    <p class="text-xs text-gray-500 leading-relaxed">Tracking information will be provided within 24-48 hours.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-16 opacity-0 reveal">
+            <a href="index.html" class="inline-block bg-gold text-white px-12 py-5 text-xs uppercase tracking-[0.3em] font-bold hover:bg-gold-dark transition shadow-2xl">Return to Collection</a>
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener('load', () => {
+            if (window.lucide) window.lucide.createIcons();
+            
+            const tl = gsap.timeline({ defaults: { ease: 'power4.out' } });
+            
+            tl.to('#check-container', { scale: 1, duration: 1, delay: 0.5 })
+              .to('.reveal', { opacity: 1, y: -20, stagger: 0.2, duration: 1 }, '-=0.5');
+            
+            // Clear cart
+            localStorage.removeItem('an_cart');
+        });
+    </script>
+<script src="js/app.js"></script>
+</body>
+</html>

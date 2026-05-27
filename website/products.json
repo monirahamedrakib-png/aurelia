@@ -1,0 +1,76 @@
+{
+  "products": [
+    {
+      "id": "watch-001",
+      "name": "Ethereal Chronograph",
+      "category": "men",
+      "price": 2499.00,
+      "description": "A masterpiece of precision, featuring a brushed matte gold finish and sapphire crystal glass.",
+      "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=800&h=1000&fit=crop",
+      "isNew": true
+    },
+    {
+      "id": "dress-001",
+      "name": "Noir Silk Slip",
+      "category": "women",
+      "price": 899.00,
+      "description": "Sensual, fluid silk designed to drape elegantly for evening sophistication.",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&h=1000&fit=crop",
+      "isNew": false
+    },
+    {
+      "id": "watch-002",
+      "name": "Midnight Obsidian",
+      "category": "men",
+      "price": 1850.00,
+      "description": "Deep black finish with gold accents for the modern gentleman.",
+      "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&h=1000&fit=crop",
+      "isNew": false
+    },
+    {
+      "id": "acc-001",
+      "name": "Golden Cufflink Set",
+      "category": "men",
+      "price": 450.00,
+      "description": "Hand-engraved matte gold cufflinks, the ultimate finishing touch.",
+      "image": "https://images.unsplash.com/photo-1611081373523-2875f5647715?w=800&h=1000&fit=crop",
+      "isNew": true
+    },
+    {
+      "id": "dress-002",
+      "name": "Velvet Evening Gown",
+      "category": "women",
+      "price": 1450.00,
+      "description": "Deep obsidian velvet with a floor-length silhouette. Designed for gala excellence.",
+      "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800&h=1000&fit=crop",
+      "isNew": true
+    },
+    {
+      "id": "suit-001",
+      "name": "Peak Lapel Tuxedo",
+      "category": "men",
+      "price": 3200.00,
+      "description": "Traditional tailoring meets modern noir. Italian wool with silk satin lapels.",
+      "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=800&h=1000&fit=crop",
+      "isNew": false
+    },
+    {
+      "id": "bag-001",
+      "name": "Quilted Leather Clutch",
+      "category": "women",
+      "price": 750.00,
+      "description": "Supple lambskin leather with a signature gold chain strap.",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&h=1000&fit=crop",
+      "isNew": true
+    },
+    {
+      "id": "shoes-001",
+      "name": "Patent Leather Oxfords",
+      "category": "men",
+      "price": 550.00,
+      "description": "High-shine patent leather for formal occasions. Hand-stitched sole.",
+      "image": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=800&h=1000&fit=crop",
+      "isNew": false
+    }
+  ]
+}
